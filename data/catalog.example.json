@@ -1,0 +1,62 @@
+{
+  "products": [
+    {"code": "K1", "name": "Kebab Original", "price": 15000, "description": "daging sapi, sayur, saus"},
+    {"code": "K2", "name": "Kebab Cheese", "price": 18000, "description": "original + keju"},
+    {"code": "K3", "name": "Kebab Spicy", "price": 17000, "description": "original + saus pedas"},
+    {"code": "M1", "name": "Es Teh Manis", "price": 5000},
+    {"code": "M2", "name": "Air Mineral", "price": 4000, "available": false}
+  ],
+  "faq": [
+    {
+      "question": "Jam buka?",
+      "answer": "Kami buka setiap hari pukul 10.00-21.00 WIB.",
+      "keywords": ["jam buka", "buka jam", "tutup jam"]
+    },
+    {
+      "question": "Apakah bisa antar?",
+      "answer": "Bisa. Tulis alamat lengkap saat memesan, ongkir dikonfirmasi oleh admin.",
+      "keywords": ["ongkir", "antar", "delivery", "kirim"]
+    },
+    {
+      "question": "Metode pembayaran?",
+      "answer": "Tunai saat ambil/terima pesanan, atau transfer/QRIS setelah admin konfirmasi.",
+      "keywords": ["bayar", "pembayaran", "qris", "transfer"]
+    },
+    {
+      "question": "Bagaimana cara memesan?",
+      "answer": "Ketik /pesan, lalu ikuti pertanyaan bot: kode produk, jumlah, nama, nomor HP, dan alamat.",
+      "keywords": ["cara pesan", "cara order", "gimana pesan"]
+    }
+  ]
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
