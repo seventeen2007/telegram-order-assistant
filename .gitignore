@@ -1,0 +1,23 @@
+# secrets
+.env
+
+# database & exports
+*.db
+*.sqlite
+*.sqlite3
+exports/
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
